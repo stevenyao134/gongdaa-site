@@ -1,0 +1,45 @@
+# GONGDA — Decorative PVC Film & PVC Edge Banding Manufacturer
+
+> GONGDA (Yiwu Gongda Trading Co., Ltd.) is a China-based manufacturer of decorative PVC film and color-matched PVC edge banding, operating since 2006. 1,000+ ready-to-match designs, OEM/ODM supply, ISO and REACH certified, free samples available.
+
+GONGDA produces decorative surface materials for furniture manufacturers, cabinet makers, distributors and interior fit-out brands. The product range covers wood-grain, marble, metallic and soft-touch PVC film, color-matched edge banding, self-adhesive film, membrane/thermoforming foil, and vacuum-pressing film. Standard film width is 1,000–1,400 mm and thickness 0.12–0.45 mm; lead time is 5–10 days for stock items, 15–20 days for production orders and 7–14 days for samples. The factory offers one-factory color matching so film and edge banding ship from the same production line without shade mismatch. Every page is published in English and Chinese with self-referencing canonicals and paired hreflang tags.
+
+## Core pages
+
+- [Home](https://www.gongdaa.com/) — company overview, capabilities and product highlights
+- [Products](https://www.gongdaa.com/products.html) — full decorative film and edge banding catalog
+- [Applications](https://www.gongdaa.com/applications.html) — furniture, cabinets, doors, wall panels, retail and hospitality uses
+- [About Us](https://www.gongdaa.com/about.html) — factory background and manufacturing capability
+- [Certifications](https://www.gongdaa.com/certifications.html) — ISO, REACH and product test reports
+- [FAQ](https://www.gongdaa.com/faq.html) — ordering, samples, specifications and shipping questions
+- [Get a Quote / Contact](https://www.gongdaa.com/contact.html) — inquiry, free sample request and contact details
+
+## Product lines
+
+- [Decorative PVC Film](https://www.gongdaa.com/products/decorative-pvc-film.html) — wood grain, marble, metallic and solid colors
+- [PVC Edge Banding](https://www.gongdaa.com/products/pvc-edge-banding.html) — color-matched edge banding for panel furniture
+- [Soft-Touch Matt PVC Film](https://www.gongdaa.com/products/soft-touch-matt-pvc-film.html) — matte soft-touch surface finish
+- [Wood Grain PVC Film](https://www.gongdaa.com/products/wood-grain-pvc-film.html) — wood-effect decorative finishes
+- [Marble & Metallic PVC Film](https://www.gongdaa.com/products/marble-metallic-pvc-film.html) — stone and metallic effects
+- [PVC Membrane Foil](https://www.gongdaa.com/products/pvc-membrane-foil.html) — vacuum pressing and thermoforming film
+- [PVC Self-Adhesive Film](https://www.gongdaa.com/products/pvc-self-adhesive-film.html) — peel-and-stick decorative film
+
+## Technical guides (blog hub, 40 articles EN + 40 ZH)
+
+- [Blog](https://www.gongdaa.com/blog.html) — material guides, finish comparisons, compliance and market articles
+- [PVC Film Buyer's Guide](https://www.gongdaa.com/blog/the-ultimate-pvc-film-buyers-guide.html) — selection, specifications and supplier vetting
+- [PVC Film Market Outlook 2026–2030](https://www.gongdaa.com/blog/pvc-film-market-outlook-2026-2030.html) — demand and trend analysis
+- [Edge Banding Thickness Guide](https://www.gongdaa.com/blog/pvc-edge-banding-thickness-guide.html) — thickness selection for furniture panels
+- [Soft-Touch PVC Film Guide](https://www.gongdaa.com/blog/what-is-soft-touch-pvc-film.html) — properties, applications and durability
+
+## 中文版本 / Chinese
+
+- [中文首页](https://www.gongdaa.com/zh/) — 公司概览与产品中心
+- [中文产品页](https://www.gongdaa.com/zh/products.html) — PVC 装饰膜与封边条全系列
+- [中文博客](https://www.gongdaa.com/zh/blog.html) — 40 篇中文技术选购指南
+- [联系我们](https://www.gongdaa.com/zh/contact.html) — 询价与免费样品申请
+
+## Optional
+
+- [Sitemap](https://www.gongdaa.com/sitemap.xml) — complete URL list (122 URLs)
+- [robots.txt](https://www.gongdaa.com/robots.txt) — crawling policy

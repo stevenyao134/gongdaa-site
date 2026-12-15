@@ -41,3 +41,13 @@ img/*.png
 !img/apple-touch-icon.png
 !img/icon-192.png
 !img/icon-512.png
+
+# Security-scanned agent skills installed locally (never deploy to public site)
+.agents/
+.secure-skills/
+
+# WorkBuddy internal skills cache
+.codebuddy/
+
+# Internal SEO audit artifacts (not published)
+gongdaa-audit/
